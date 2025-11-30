@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Stack+Sans+Notch:wght@200..700&display=swap" rel="stylesheet">
+     <style>
+      body{
+        margin:0;
+        padding: 0;
+      }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: lightblue;
+      background-image: url('input.jpg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      height: 100vh;
+      width: 100vw;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+   align-items: center;
+    }
+    .maindiv{
+      height: 80%;
+      width: 50%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+   align-items: center;
+   background-color:rgb(255 255 255 / 0.5);
+border-radius: 10px;
+   backdrop-filter: blur(1px);
+   gap: 5px;
+    }
+    p{
+      font-family: "Stack Sans Notch";
+  font-optical-sizing: auto;
+  font-size: 150%;
+  margin: 8px;
+
+    }
+    
+    .input{
+      border-radius:5px;
+      height: 35px;
+      width: 270px;
+         background-color:rgb(255 255 255 / 1);
+    border: 1px dashed red;
+    text-align: center;
+    font-size: 20px;
+        }
+    ::placeholder{
+      color: red;
+      font-size: 20px;
+      text-align: center;
+      
+
+    }
+
+    button{
+      border-radius: 10px;
+height: 10%;
+width: 25%;
+background-color: black;
+color: white;
+font-size: 25px;
+background: #833AB4;
+background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+
+    }
+    button:hover{
+     transform: scale(1.02);
+      cursor: grab;
+      
+    }
+
+  </style>
+</head>
+<body>
+    <div class="maindiv">
+        <p style="font-weight: 900;font-size: xx-large;margin: 20px;text-decoration: underline;">Hello Players </p>
+        <p style="color: red;display:none;" id="warning" >Warning : Please Enter The Names</p>
+        <p>Enter Players Name's</p>
+        <div class="inputdiv" style="display: flex;align-items: center;justify-content: center;flex-direction: column;gap: 5px;" >
+            <p>Enter the Player 1 Name (X)</p>
+        <input type="text" class="input" id="input1" placeholder="Name" >
+        <p>Enter the Player 1 Name (O)</p>
+        <input type="text" class="input" id="input2" placeholder="Name">
+        </div>
+        <button onclick="renderpage()">Start</button>
+    </div>
+    <script src="username.js"></script>
+</body>
+</html>
